@@ -28,11 +28,12 @@
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);font-weight:300;color:var(--cream);line-height:1.6;background:#0a0705}
 a{color:inherit;text-decoration:none}
+.hidden{display:none!important}
 img{display:block;max-width:100%}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-nav{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1200px;margin:0 auto}
-nav img{height:44px;mix-blend-mode:lighten}
-nav a.lnk{height:40px;display:inline-flex;align-items:center;padding:0 14px;font-family:var(--serif);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(226,189,122,.5);background:rgba(0,0,0,.35)}
+nav:not(.fab){position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:16px 22px;max-width:1200px;margin:0 auto}
+nav:not(.fab) img{height:44px;mix-blend-mode:lighten}
+nav:not(.fab) a.lnk{height:40px;display:inline-flex;align-items:center;padding:0 14px;font-family:var(--serif);font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(226,189,122,.5);background:rgba(0,0,0,.35)}
 .hero{position:relative;min-height:92vh;min-height:92svh;display:flex;align-items:flex-end;background:#000 url("salle-jaipur-centrale-brazzaville.jpg") center 40%/cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.25) 25%,rgba(0,0,0,.75) 55%,rgba(0,0,0,.95) 100%)}
 .hero .wrap{position:relative;z-index:1;padding-bottom:54px;width:100%}
@@ -76,6 +77,29 @@ footer{padding:34px 0 46px;text-align:center;border-top:1px solid rgba(226,189,1
 footer img{height:54px;margin:0 auto 12px;mix-blend-mode:lighten}
 footer a{color:#c9a46c}
 .warn{margin-top:8px;font-size:.72rem}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.dish{border:1px solid rgba(226,189,122,.35);background:rgba(255,255,255,.02);overflow:hidden}
+.dish img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dish div{padding:18px 18px 22px;text-align:center}
+.dish b{display:block;font-family:var(--serif);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.95rem;color:var(--gold);margin-bottom:6px}
+.dish span{font-size:.92rem;color:var(--soft)}
+.resa{background:#0f0a07}
+.resa .cta{justify-content:center}
+.ev{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.ev div{border:1px solid rgba(226,189,122,.3);padding:20px 14px;text-align:center;font-family:var(--serif);letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;color:var(--gold)}
+.hours{max-width:420px;margin:30px auto 0;border:1px solid rgba(226,189,122,.35);padding:8px 22px}
+.hours div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(226,189,122,.15);color:var(--soft)}
+.hours div:last-child{border-bottom:0}.hours b{font-weight:400;color:var(--cream)}
+.map{margin-top:34px;border:1px solid rgba(226,189,122,.35);overflow:hidden}
+.map iframe{display:block;width:100%;height:340px;border:0;filter:grayscale(.3) invert(.92) contrast(.9) hue-rotate(180deg)}
+.fab{display:none}
+@media(max-width:760px){
+ .dishes{grid-template-columns:1fr}.ev{grid-template-columns:1fr 1fr}
+ body{padding-bottom:64px}
+ .fab{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,7,5,.96);border-top:1px solid rgba(226,189,122,.5);padding-bottom:env(safe-area-inset-bottom)}
+ .fab a{padding:15px 4px;text-align:center;font-family:var(--serif);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border-right:1px solid rgba(226,189,122,.2)}
+ .fab a:last-child{border-right:0}.fab a.wa{background:var(--gold);color:#1a0f05}
+}
 @media(max-width:760px){
  .hero{min-height:88svh}
  .tiles,.info{grid-template-columns:1fr}
@@ -111,6 +135,19 @@ footer a{color:#c9a46c}
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Du côté de la cuisine</h2>
+    <p class="lead">Des assiettes soignées, des sauces onctueuses et des desserts à partager.</p>
+    <div class="dishes">
+      <a class="dish" href="menu.html#carte"><img src="plat-poulet-sauce-jaipur-centrale.jpg" alt="Poulet grillé, sauce crémeuse et riz parfumé chez Jaipur Centrale" loading="lazy"><div><b>Poulet &amp; sauce crémeuse</b><span>Riz parfumé, pommes paille</span></div></a>
+      <a class="dish" href="menu.html#carte"><img src="desserts-jaipur-centrale.jpg" alt="Desserts et pâtisseries de Jaipur Centrale" loading="lazy"><div><b>Desserts &amp; douceurs</b><span>Pour finir en beauté</span></div></a>
+      <a class="dish" href="menu.html#carte"><img src="plat-poulet-pommes-paille-jaipur-centrale.jpg" alt="Poulet aux pommes paille et sauce persillée chez Jaipur Centrale" loading="lazy"><div><b>Poulet aux pommes paille</b><span>Sauce persillée</span></div></a>
+    </div>
+    <div class="center"><a class="btn" href="menu.html#carte">Voir toute la carte</a></div>
+  </div>
+</section>
+
 <section style="background:#0f0a07">
   <div class="wrap">
     <h2>L’ambiance</h2>
@@ -136,6 +173,16 @@ footer a{color:#c9a46c}
   </div>
 </section>
 
+<section class="resa">
+  <div class="wrap">
+    <h2>Réservations &amp; événements</h2>
+    <p class="lead">Anniversaire, soirée entre amis, repas d’équipe ou privatisation : contactez-nous, nous organisons votre moment.</p>
+    <div class="ev"><div>Anniversaires</div><div>Soirées</div><div>Repas d’équipe</div><div>Privatisation</div></div>
+    <div class="hours hidden" id="hours"></div>
+    <div class="cta" style="margin-top:30px"><a class="btn fill" href="https://wa.me/242066951111?text=Bonjour%20Jaipur%20Centrale%2C%20je%20souhaite%20r%C3%A9server" target="_blank" rel="noopener">Réserver sur WhatsApp</a><a class="btn" href="tel:+242066951111">Appeler</a></div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <h2>Nous trouver</h2>
@@ -144,6 +191,7 @@ footer a{color:#c9a46c}
       <div class="card"><h3>Téléphone</h3><p><a href="tel:+242066951111">+242 06 695 11 11</a></p></div>
       <div class="card"><h3>Avis</h3><p><a href="https://search.google.com/local/reviews?placeid=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Lire les avis Google</a></p></div>
     </div>
+    <div class="map"><iframe title="Carte Google Maps : Jaipur Centrale, Brazzaville" src="https://maps.google.com/maps?q=Jaipur%20Centrale%20Brazzaville&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     <div class="center"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jaipur%20Centrale%20Brazzaville&query_place_id=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Itinéraire sur Google Maps</a></div>
       </div>
 </section>
@@ -154,5 +202,11 @@ footer a{color:#c9a46c}
   <p class="warn">L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p>
   <p style="margin-top:10px">Site par <a href="#">l’Atelier KPM</a></p>
 </footer>
+<nav class="fab" aria-label="Contact rapide"><a href="tel:+242066951111">Appeler</a><a class="wa" href="https://wa.me/242066951111?text=Bonjour%20Jaipur%20Centrale%2C%20je%20souhaite%20r%C3%A9server" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Jaipur%20Centrale%20Brazzaville&query_place_id=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Itinéraire</a></nav>
+<script>
+/* HORAIRES : remplir ci-dessous pour afficher le bloc, ex. ["Lundi – Vendredi","8h – 23h"] ; vide = masqué */
+const HORAIRES=[];
+if(HORAIRES.length){const h=document.getElementById("hours");h.innerHTML=HORAIRES.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");h.classList.remove("hidden")}
+</script>
 </body>
 </html>
