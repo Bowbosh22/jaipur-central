@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Menu — Jaipur Centrale, Bar BBQ &amp; Snack bar à Brazzaville</title>
+<meta name="description" content="Menu de Jaipur Centrale à Brazzaville : grillades BBQ, pizzas, sandwichs, shawarma, cocktails, vins et boissons avec les prix en FCFA. Rond-point City Center.">
+<meta property="og:type" content="restaurant.menu">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Jaipur Centrale">
+<meta property="og:title" content="Menu — Jaipur Centrale, Bar BBQ &amp; Snack bar à Brazzaville">
+<meta property="og:description" content="Grillades BBQ, pizzas, sandwichs, cocktails, vins et boissons avec les prix en FCFA. Rond-point City Center, Brazzaville.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#ffefdc; --ink:#2b1a10; --soft:#6f5a48; --orange:#d9731a; --tab:#cf5f1b; --leaf:#2f8a3a;
+  --sans:'Jost','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--cream);line-height:1.45;min-height:100vh;
+  background-color:#1d0e07;
+  background-image:
+    repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,rgba(255,190,130,.03) 1px 2px,transparent 2px 7px),
+    repeating-linear-gradient(0deg,transparent 0 23px,rgba(0,0,0,.25) 23px 24px,transparent 24px 61px),
+    linear-gradient(180deg,#2c1509 0%,#1a0c06 100%);
+  background-attachment:fixed}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+.hidden{display:none!important}
+.wrap{max-width:680px;margin:0 auto;padding:0 16px}
+.flame{display:block;margin:0 auto 10px}
+.btn{display:block;width:100%;padding:16px 18px;border:.8px solid var(--cream);background:rgba(0,0,0,.42);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--cream);text-transform:uppercase;
+  letter-spacing:.16em;font-size:1.02rem;font-weight:300;text-align:center;transition:background .2s,border-color .2s}
+.btn:hover,.btn:active{background:var(--tab);border-color:var(--tab)}
+
+/* ---------- ACCUEIL ---------- */
+#bg{position:fixed;inset:0;z-index:-1;background:#000 url("salle-jaipur-centrale-brazzaville.jpg") center/cover no-repeat}
+#bg::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.08) 36%,rgba(0,0,0,.2) 60%,rgba(0,0,0,.94) 100%)}
+#home{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:42px 20px 22px}
+.logo{display:block;width:min(76%,320px);margin:0 auto 8px;mix-blend-mode:lighten}
+.tag{text-align:center;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:#e8c9a4;text-shadow:0 1px 8px #000}
+.pdj{margin-top:auto;margin-bottom:20px;padding:16px 18px;text-align:center;border:1px solid rgba(226,189,122,.6);background:rgba(10,7,5,.78);position:relative}
+.pdj::before,.pdj::after{content:"";position:absolute;width:16px;height:16px;border:1px solid #e2bd7a}
+.pdj::before{top:4px;left:4px;border-right:0;border-bottom:0}
+.pdj::after{bottom:4px;right:4px;border-left:0;border-top:0}
+.pdj-label{display:block;font-family:'Cinzel',serif;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem;color:#e2bd7a}
+.pdj-name{display:block;font-family:'Cinzel',serif;font-weight:500;letter-spacing:.07em;text-transform:uppercase;font-size:1.05rem;color:#fff;margin-top:7px}
+.pdj-desc{display:block;font-size:.84rem;color:#d6c6ad;margin-top:5px}
+.pdj-price{display:block;font-family:'Cinzel',serif;color:#e2bd7a;margin-top:7px;font-size:1rem}
+.pdj+.choices{margin-top:0}
+.choices{display:grid;gap:12px;margin-top:auto}
+.addr{text-align:center;font-size:.84rem;color:#dcc7ad;margin-top:22px;line-height:1.6}
+.addr b{font-weight:400;color:var(--cream);display:block;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin-bottom:2px}
+.credit{text-align:center;color:#8f7d6a;font-size:.72rem;margin-top:18px;letter-spacing:.05em}
+.credit a{color:#c9a46c}
+.home-review{margin-top:12px}
+
+/* ---------- MENU ---------- */
+.hdr{position:sticky;top:0;z-index:50;background:#000;border-bottom:3px solid var(--orange)}
+.hdr .in{max-width:680px;margin:0 auto;height:58px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.back{width:40px;height:40px;display:grid;place-items:center;font-size:1.5rem;font-weight:300}
+.hlogo{height:40px;mix-blend-mode:lighten}
+.sw{padding:9px 14px;border:.8px solid var(--cream);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:400;color:var(--cream);min-width:40px}
+.hero{position:relative;height:200px;background:#000 url("cocktail-jaipur-centrale-brazzaville.jpg") center 55%/cover no-repeat;display:flex;align-items:flex-end;justify-content:center}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.82))}
+.hero h1{position:relative;z-index:1;font-weight:300;font-size:2.3rem;letter-spacing:.06em;padding-bottom:18px;text-align:center}
+.tabs{position:sticky;top:61px;z-index:40;display:flex;overflow-x:auto;background:var(--cream);scrollbar-width:none;-ms-overflow-style:none;box-shadow:0 2px 10px rgba(0,0,0,.35)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;padding:15px 18px;color:var(--ink);font-size:.95rem;font-weight:400;white-space:nowrap;border-right:1px solid rgba(43,26,16,.1)}
+.tab.active{background:var(--tab);color:#fff}
+.tools{display:flex;gap:10px;margin:22px 0 4px}
+.search{flex:1;min-width:0;padding:13px 14px;border:.8px solid rgba(255,239,220,.5);background:rgba(0,0,0,.35);color:var(--cream);font:inherit;font-size:.95rem}
+.search::placeholder{color:#a8977f}
+.search:focus{outline:none;border-color:var(--orange)}
+.vegbtn{display:flex;align-items:center;gap:7px;padding:0 14px;border:.8px solid rgba(255,239,220,.5);font-size:.82rem;color:var(--cream);white-space:nowrap;background:rgba(0,0,0,.35)}
+.vegbtn.on{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.vegbtn .leaf{border-color:#8fd694}
+.vegbtn.on .leaf{border-color:#fff}
+.vegbtn.on .leaf::after{background:#fff}
+
+section.cat{background:var(--cream);color:var(--ink);margin:22px 0;scroll-margin-top:126px;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.cat h2{font-size:1.2rem;font-weight:500;padding:18px 18px 4px;letter-spacing:.02em}
+.cat .note{color:var(--soft);font-size:.86rem;padding:0 18px 8px;font-style:italic}
+.sub{margin-top:10px;padding:9px 18px;background:#f2d9bd;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:#7a3a12}
+.item{padding:13px 18px;border-top:1px solid rgba(43,26,16,.1)}
+.cat h2 + .item,.cat .note + .item{border-top:1px solid rgba(43,26,16,.14)}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.name{font-weight:400;font-size:1rem}
+.price{font-weight:500;white-space:nowrap;font-size:.98rem}
+.price small{font-weight:300;font-size:.68rem;margin-left:3px;color:var(--soft);letter-spacing:.06em}
+.desc{color:var(--soft);font-size:.86rem;margin-top:3px;max-width:88%}
+.leaf{display:inline-grid;place-items:center;width:15px;height:15px;border:1.5px solid var(--leaf);border-radius:3px;margin-left:8px;vertical-align:1px}
+.leaf::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--leaf)}
+.empty{text-align:center;color:#c9b8a2;padding:60px 0}
+
+
+/* ---------- STYLE MENU « CARTE NOIR & OR » ---------- */
+:root{--gold:#e2bd7a;--gold2:#b8935a;--serif:'Cinzel','Times New Roman',serif}
+#menu{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.82))}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:2.4rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-bottom:26px}
+.hero h1 .flame{display:none}
+.hero h1::after{content:"";display:block;width:140px;height:1px;margin:12px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.tabs{background:#0b0805;border-bottom:1px solid rgba(226,189,122,.35)}
+.tab{color:#d8c4a2;font-family:var(--serif);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;border-right:1px solid rgba(226,189,122,.14)}
+.tab.active{background:transparent;color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+section.cat{background:rgba(10,7,5,.86);color:var(--cream);border:1px solid rgba(226,189,122,.35);box-shadow:0 8px 30px rgba(0,0,0,.55);position:relative}
+section.cat::before,section.cat::after{content:"";position:absolute;width:26px;height:26px;border:1px solid var(--gold);pointer-events:none}
+section.cat::before{top:6px;left:6px;border-right:0;border-bottom:0}
+section.cat::after{bottom:6px;right:6px;border-left:0;border-top:0}
+.cat h2{font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:.2em;text-transform:uppercase;text-align:center;color:var(--gold);padding:26px 18px 10px}
+.cat h2::before{content:"✦  ";font-size:.7em;vertical-align:2px}
+.cat h2::after{content:"  ✦";font-size:.7em;vertical-align:2px}
+.cat .note{color:#b9a687;text-align:center}
+.sub{background:rgba(226,189,122,.1);color:var(--gold);text-align:center;font-family:var(--serif)}
+.item{display:flex;gap:14px;align-items:center;padding:14px 18px;border-top:1px solid rgba(226,189,122,.14)}
+.cat h2 + .item,.cat .note + .item{border-top:1px solid rgba(226,189,122,.22)}
+.item .txt{flex:1;min-width:0}
+.item .thumb{flex:none;width:88px;height:88px;object-fit:cover;border:1px solid rgba(226,189,122,.55);background:#000}
+.row{display:block}
+.name{display:block;font-family:var(--serif);font-weight:500;font-size:.95rem;letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+.desc{color:#d6c6ad;font-size:.84rem;margin-top:5px;max-width:100%}
+.price{display:block;margin-top:7px;color:var(--gold);font-family:var(--serif);font-weight:500;font-size:1.02rem}
+.price small{color:#b9a687}
+.leaf{margin-left:8px}
+
+.info{margin:0 0 18px;border:1px solid rgba(226,189,122,.35);background:rgba(10,7,5,.86);color:#d6c6ad}
+.info summary{cursor:pointer;padding:14px 18px;font-family:var(--serif);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:var(--gold);list-style:none}
+.info summary::after{content:"+";float:right}
+.info[open] summary::after{content:"–"}
+.info ol{padding:0 18px 16px 38px;font-size:.86rem;line-height:1.5}
+.info li{margin:5px 0}
+footer{padding:26px 0 40px;text-align:center}
+footer .addr{margin-top:0;margin-bottom:18px}
+.warn{color:#9d8a76;font-size:.74rem;margin:16px 0 0}
+footer .btn{max-width:320px;margin:0 auto 18px}
+</style>
+<style>.item{padding:13px 18px}.hero{height:190px}.logo{width:min(80%,340px)}</style>
+</head>
+<body>
+<div id="bg"></div>
+<main id="home" class="wrap">
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Menu de Jaipur Centrale à Brazzaville : grillades BBQ, pizzas, cocktails et boissons</h1>
+  <img class="logo" src="logo-jaipur-centrale.png" alt="Logo Jaipur Centrale, Bar BBQ à Brazzaville">
+  <p class="tag">Découvrez notre carte</p>
+  <div class="choices">
+    <button class="btn" data-go="carte">La carte</button>
+    <button class="btn" data-go="bar">Bar &amp; boissons</button>
+    <a class="btn hidden home-review" id="reviewHome" href="#" target="_blank" rel="noopener">★ Laisser un avis</a>
+  </div>
+  <p class="addr"><b>Jaipur Centrale — Bar BBQ</b>Rond-point City Center, Brazzaville<br>+242 06 695 11 11</p>
+  <p class="credit"><a href="index.html">← Retour au site</a> · Menu digital par <a href="#" class="creditLink">l’Atelier KPM</a></p>
+</main>
+<div id="menu" class="hidden">
+  <header class="hdr"><div class="in">
+    <button class="back" id="back" aria-label="Retour">←</button>
+    <img class="hlogo" src="logo-jaipur-centrale.png" alt="Logo Jaipur Centrale">
+    <button class="sw" id="sw"></button>
+  </div></header>
+  <div class="hero"><h1 id="menuTitle"></h1></div>
+  <nav class="tabs" id="tabs"></nav>
+  <main class="wrap">
+    <div class="tools">
+      <input class="search" id="search" type="search" placeholder="Rechercher…" autocomplete="off">
+      <button class="vegbtn" id="vegBtn"><span class="leaf"></span>Végétarien</button>
+    </div>
+    <div id="content"></div>
+  </main>
+  <footer class="wrap">
+    <p class="addr"><b>Jaipur Centrale — Bar BBQ</b>Rond-point City Center, Brazzaville<br>+242 06 695 11 11</p>
+    <a class="btn hidden" id="reviewFoot" href="#" target="_blank" rel="noopener">★ Laisser un avis</a>
+    <p class="warn hidden" id="warn">L’abus d’alcool est dangereux pour la santé. À consommer avec modération.</p>
+    <p class="credit">Menu digital par <a href="#" class="creditLink">l’Atelier KPM</a></p>
+  </footer>
+</div>
+<script>
+const CONFIG={ reviewUrl:"https://search.google.com/local/writereview?placeid=ChIJe3uwZgAzahoRZr8sHpfgOxg", kpmUrl:"" };
+const MENU={"carte": {"title": "La carte", "cats": [{"id": "petitdej", "name": "Petit déjeuner", "items": [["À la française", 5000, "Café, croissant, omelette, jus en verre", 0], ["Royal", 8000, "Croissant salé, omelette, jus en verre, pain", 0], ["Croque madame", 5000, "Pain de mie, jambon, sauce béchamel, fromage, œuf au plat", 0], ["Croque monsieur", 5000, "Pain de mie, jambon, sauce béchamel, fromage", 0]]}, {"id": "aperitifs", "name": "Apéritifs & salades", "items": [["Crevettes frites", 9000, "", 0], ["Crevettes tempura", 9500, "", 0], ["Poisson tempura", 8500, "", 0], ["Salade nature", 4000, "Laitue, oignon, tomate, concombre, olive, carotte", 1], ["Salade niçoise au thon", 5000, "Laitue, oignon, œuf, haricots verts, concombre, thon, carotte, pomme de terre, olive, cornichons", 0], ["Avocat tex-mex", 5500, "Laitue, avocat, concombre, poivron, carotte, olive, oignon, tomate", 1], ["Salade César", 5500, "Laitue, poulet, fromage, olive, croûtons", 0]]}, {"id": "grillades", "name": "Grillades BBQ", "note": "Notre spécialité, cuite au feu", "items": [["Brochette de poulet au BBQ", 7500, "", 0], ["Brochette de bœuf au BBQ", 8500, "", 0], ["Brochette d’agneau au BBQ", 9000, "", 0], ["Brochette de poisson", 9000, "", 0], ["Brochette de gambas", 12000, "", 0], ["Brochette géante", 15000, "", 0], ["Brochette sur le feu", 15000, "", 0]]}, {"id": "sandwichs", "name": "Sandwichs", "items": [["Sandwich au thon", 4000, "Thon, oignon, tomate, laitue, fromage, frites", 0], ["Sandwich jambon fromage", 4000, "Jambon, fromage, laitue, tomate, oignon, frites", 0], ["Sandwich végétarien", 5000, "Oignon, tomate, concombre, avocat, fromage, laitue, frites", 1], ["Sandwich à la viande", 4500, "Viande hachée, oignon, tomate, fromage, laitue, frites", 0], ["Sandwich au poulet", 4000, "Poulet, oignon, tomate, fromage, laitue, frites", 0], ["Hot-dog", 3500, "Saucisse de poulet, oignon, laitue, tomate, frites", 0], ["Sandwich saucisses à l’ail", 3500, "Saucisse à l’ail, oignon, tomate", 0], ["Club sandwich au poulet", 5000, "Pain de mie, poulet, laitue, oignon, concombre, tomate, fromage, frites", 0], ["Club sandwich à la viande", 5500, "Pain de mie, viande hachée, laitue, oignon, concombre, tomate, fromage, frites", 0]]}, {"id": "shawarma", "name": "Shawarma", "items": [["Shawarma simple", 3000, "Poulet ou viande", 0], ["Shawarma poulet avec frites", 3500, "", 0], ["Shawarma viande avec frites", 3500, "", 0], ["Shawarma mix avec frites", 4000, "", 0]]}, {"id": "omelettes", "name": "Omelettes", "items": [["Omelette nature", 2000, "", 1], ["Omelette viande", 3500, "", 0], ["Omelette jambon", 3000, "", 0], ["Omelette au thon", 3500, "", 0], ["Omelette petits pois", 3500, "", 1], ["Omelette fromage", 3000, "", 1]]}, {"id": "crepes", "name": "Crêpes", "groups": [{"sub": "Salées", "items": [["Fromage jambon", 4000, "", 0], ["Fromage thon", 4000, "", 0], ["Fromage viande hachée", 4500, "", 0]]}, {"sub": "Sucrées", "items": [["Nature", 2500, "", 1], ["Chocolat", 3000, "", 1], ["Chocolat banane", 4000, "", 1], ["Chocolat fruit", 5000, "", 1]]}]}, {"id": "pizzas", "name": "Pizzas", "items": [["Pizza Margarita", 5000, "Sauce tomate, mozzarella, cheddar, basilic", 1], ["Pizza 4 saisons", 6000, "Sauce tomate, mozzarella, cheddar, pesto vert, pesto rouge, gouda", 0], ["Pepperoni", 6500, "Sauce tomate, mozzarella, cheddar, pepperoni", 0], ["Chipotle poulet", 7500, "Poulet mariné sauce chipotle, poivrons, mozzarella, cheddar", 0], ["Pizza hawaïenne", 8000, "Sauce tomate, crème fraîche, bacon, mozzarella, cheddar, ananas", 0], ["Texas barbecue poulet", 6000, "Sauce tomate, saucisse de poulet, poulet mariné BBQ, mozzarella, cheddar", 0], ["Pizza italienne à la viande", 8500, "Sauce tomate, viande hachée, mozzarella, cheddar, oignon, tomate, poivron vert", 0], ["Pizza californienne", 9000, "Sauce tomate, oignon, poivrons, champignon, olive, maïs, carotte, haricots verts, brocoli, mozzarella, cheddar", 1], ["Pizza sicilienne", 12000, "Sauce tomate, gambas, thon, poivrons, mozzarella, cheddar", 0], ["Pizza reine", 6500, "Sauce tomate, mozzarella, cheddar, jambon, champignon, maïs", 0], ["Jambon fromage", 6500, "Sauce tomate, mozzarella, cheddar, jambon", 0], ["Pizza monstre", 18000, "Spécial du cuisinier", 0]]}, {"id": "partager", "name": "À partager", "items": [["Planche de charcuterie traditionnelle", 15000, "Charcuteries fines, pains et condiments", 0]]}]}, "bar": {"title": "Bar & boissons", "cats": [{"id": "signature", "name": "Cocktails signature", "items": [["Spinos Alco", 5500, "Rhum blanc, liqueur coco, Malibu, jus d’ananas, jus d’orange", 0], ["Barbie", 6000, "Cocktail crème : vodka, Baileys, jus d’ananas, sirop caramel, lait", 0], ["Blue Orange", 6000, "Vodka, curaçao bleu, jus de passion, citron vert", 0], ["Coco Ginger", 6500, "Tequila, Malibu, jus de citron, jus de gingembre", 0], ["Paradis arc-en-ciel", 6000, "Vodka, curaçao bleu, sirop de grenadine, jus d’ananas", 0], ["Jaipur spécial sour", 7000, "Création du barman", 0]]}, {"id": "classiques", "name": "Cocktails classiques", "items": [["Mojito", 5500, "Rhum blanc, menthe, citron, sirop de sucre, soda", 0], ["Piña colada", 6000, "Rhum blanc, Malibu, crème de coco, jus d’ananas", 0], ["Old fashioned", 5000, "Bourbon, angostura bitter", 0], ["Whisky sour", 5000, "Bourbon, blanc d’œuf, jus de citron, sirop de sucre", 0], ["Margarita", 5000, "Tequila, Cointreau, jus de citron, sirop de sucre, sel", 0], ["Long Island Ice Tea", 8000, "Vodka, rhum, gin, tequila, Cointreau, jus de citron, Coca", 0], ["Long Island Beach Tea", 8000, "Vodka, rhum, gin, tequila, Cointreau, jus de citron, jus de cranberry", 0], ["Bora Bora", 6000, "Rhum blanc, jus d’ananas, jus de passion, grenadine, jus de citron", 0], ["Kir royal", 12000, "Crème de cassis, champagne", 0]]}, {"id": "shoots", "name": "Shooters", "items": [["Tequila", 5000, "", 0], ["Blue Kamalaze", 4000, "Vodka, curaçao bleu, triple sec, jus de citron, sirop de sucre", 0], ["B-52", 4000, "Cointreau, Kahlúa, Baileys", 0], ["Jägerbomb", 5000, "Jägermeister, Red Bull", 0], ["Cerveau extraterrestre", 4500, "Peach schnapps, Baileys, curaçao bleu, grenadine", 0]]}, {"id": "mocktails", "name": "Mocktails", "items": [["Virgin mojito", 5000, "Menthe, citron, sirop de sucre, soda", 1], ["Virgin piña colada", 5500, "Crème de coco, glace vanille, jus d’ananas", 1], ["Bali", 5000, "Jus d’ananas, citron vert, purée de banane, fraise", 1], ["Forever young", 5500, "Jus d’ananas, jus d’orange, purée de mangue, citron vert", 1], ["Perfect saveur", 6000, "Jus de pastèque, orange, cranberry, purée de framboise", 1], ["Green apple cooler", 5500, "Jus d’ananas, jus de pomme, sirop de menthe, citron vert", 1], ["Mango berry cooler", 5000, "Jus de mangue, purée de mangue, citron vert, Sprite", 1], ["Création du barman", 10000, "Jus pressé de pastèque, ananas, banane, abricot", 1]]}, {"id": "smoothies", "name": "Smoothies & milkshakes", "groups": [{"sub": "Smoothies", "items": [["Banane", 5000, "", 1], ["Fraise", 6000, "", 1], ["Mangue", 5000, "", 1], ["Ananas", 5000, "", 1], ["Mix berries", 5500, "", 1]]}, {"sub": "Milkshakes", "items": [["Banane", 4000, "", 1], ["Fraise", 6000, "", 1], ["Caramel", 5000, "", 1], ["Chocolat", 5000, "", 1], ["Vanille", 5500, "", 1], ["Oreo", 6000, "", 1]]}]}, {"id": "soft", "name": "Jus & boissons", "groups": [{"sub": "Jus pressés (fruits de saison)", "items": [["Orange", 4000, "", 1], ["Ananas", 4500, "", 1], ["Pastèque", 4000, "", 1], ["Cocktail 2 fruits", 5000, "", 1]]}, {"sub": "Iced latte", "items": [["Iced caramel latte", 3500, "", 0], ["Iced vanille latte", 3000, "", 0], ["Iced menthe latte", 3000, "", 0], ["Lait à la menthe", 3000, "", 0]]}, {"sub": "Boissons chaudes", "items": [["Café Nespresso", 1500, "", 0], ["Café allongé", 2000, "", 0], ["Cappuccino", 3000, "", 0], ["Thé camomille", 2000, "", 0], ["Thé à la menthe", 2000, "", 0], ["Thé au citron", 2000, "", 0], ["Thé gingembre", 3000, "", 0], ["Miel", 1000, "", 0]]}, {"sub": "Sodas", "items": [["Soda", 1000, "", 0], ["Perrier", 1500, "", 0], ["Tonic", 1500, "", 0], ["Coca", 1500, "", 0], ["Fanta", 1500, "", 0], ["Sprite", 1500, "", 0], ["Pepsi", 1500, "", 0], ["Red Bull", 2000, "", 0]]}]}, {"id": "bieres", "name": "Bières", "items": [["Ngok", 2000, "", 0], ["Primus", 2000, "", 0], ["Castel", 2000, "", 0], ["33 Export", 1500, "", 0], ["Heineken", 2000, "", 0]]}, {"id": "vins", "name": "Vins", "groups": [{"sub": "Au verre (15 cl)", "items": [["Verre de vin blanc ou rouge", 2000, "", 0], ["Vin blanc — Malesan", 5000, "", 0], ["Vin rouge — Bordeaux supérieur Calvet", 5000, "", 0], ["Porto", 4000, "", 0]]}, {"sub": "Blancs secs (bouteille)", "items": [["Marius", 15000, "", 0], ["Calvet Chardonnay", 18000, "", 0], ["Belleruche", 20000, "", 0], ["Bila-Haut", 30000, "", 0], ["Barton & Guestier cuvée spéciale", 30000, "", 0], ["Sancerre Plessis", 35000, "", 0], ["Mouton Cadet", 35000, "", 0], ["Calvet Chablis", 40000, "", 0]]}, {"sub": "Rouges (bouteille)", "items": [["JP Chenet Cabernet", 10000, "", 0], ["Bordeaux Barton & Guestier", 15000, "", 0], ["Castel Merlot / Cabernet Syrah", 15000, "", 0], ["Côtes du Rhône", 15000, "", 0], ["Côtes de Bourg Château Peychaud", 20000, "", 0], ["Bordeaux supérieur Calvet", 25000, "", 0], ["Chevalier d’Arcins Haut-Médoc", 35000, "", 0], ["Sancerre", 35000, "", 0], ["Saint-Émilion Mouton Cadet", 45000, "", 0], ["Château Fernandes Graves", 45000, "", 0], ["Château Montlabert Grand Cru", 60000, "", 0], ["Grand Cru (selon disponibilité)", 100000, "", 0]]}, {"sub": "Rosés (bouteille)", "items": [["Mouton Cadet", 25000, "", 0], ["Les Jolies Filles", 18000, "", 0], ["Réserve Naturelle", 20000, "", 0]]}, {"sub": "Moelleux & demi-doux (bouteille)", "items": [["Malesan Bordeaux", 25000, "", 0], ["Haut Danjon", 25000, "", 0], ["Château Rousseau Bordeaux", 25000, "", 0], ["Calvet Sauternes", 50000, "", 0]]}]}, {"id": "whisky", "name": "Whiskies", "note": "Prix du verre de 6 cl · prix de la bouteille indiqué", "items": [["Sir Edward’s", 2500, "Bouteille : 12 000 FCFA", 0], ["Red Label", 3500, "Bouteille : 22 000 FCFA", 0], ["Grant’s", 3500, "Bouteille : 18 000 FCFA", 0], ["William Lawson’s", 3500, "Bouteille : 15 000 FCFA", 0], ["J&B", 3500, "Bouteille : 20 000 FCFA", 0], ["Ballantine’s", 3500, "Bouteille : 25 000 FCFA", 0], ["Cutty Sark", 3500, "Bouteille : 20 000 FCFA", 0], ["Jameson Irish", 4000, "Bouteille : 35 000 FCFA", 0], ["Black Label", 5000, "Bouteille : 45 000 FCFA", 0], ["Jack Daniel’s", 5000, "Bouteille : 45 000 FCFA", 0], ["Chivas Regal 12 ans", 5500, "Bouteille : 50 000 FCFA", 0], ["Jameson Black Barrel", 5000, "Bouteille : 45 000 FCFA", 0], ["Ballantine’s 12 ans", 6000, "Bouteille : 45 000 FCFA", 0], ["Glenfiddich 12 ans", 6000, "Bouteille : 85 000 FCFA", 0], ["Glenmorangie 10 ans", 6000, "Bouteille : 85 000 FCFA", 0], ["Singleton", 7000, "Bouteille : 90 000 FCFA", 0], ["Talisker 10 ans", 7000, "Bouteille : 90 000 FCFA", 0], ["Glenmorangie 12 ans", 8000, "Bouteille : 95 000 FCFA", 0], ["JW Double Black", 6000, "Bouteille : 85 000 FCFA", 0], ["Chivas Regal 15 ans", 8000, "Bouteille : 85 000 FCFA", 0], ["JW Gold Label", 10000, "Bouteille : 65 000 FCFA", 0], ["Chivas Regal 18 ans", 12000, "Bouteille : 95 000 FCFA", 0]]}, {"id": "champagnes", "name": "Champagnes", "note": "À la coupe : 10 000 FCFA", "items": [["Nicolas Feuillatte Brut", 50000, "", 0], ["Nicolas Feuillatte Blanc de Blancs", 55000, "", 0], ["Trouillard Elixium", 60000, "", 0], ["Laurent-Perrier Brut", 65000, "", 0], ["Mumm Cordon Rouge", 70000, "", 0], ["Moët & Chandon Brut", 90000, "", 0], ["Ruinart Brut", 120000, "", 0], ["Ruinart Blanc de Blancs", 145000, "", 0]]}, {"id": "spiritueux", "name": "Spiritueux", "note": "Prix du verre de 6 cl", "groups": [{"sub": "Cognacs", "items": [["Armagnac", 5000, "", 0], ["Courcel", 5000, "", 0], ["Hennessy VS", 7000, "", 0], ["Hennessy VSOP", 12000, "", 0]]}, {"sub": "Gins", "items": [["Gordon’s", 3000, "", 0], ["Hendrick’s", 4000, "", 0], ["Bombay Sapphire", 5000, "", 0], ["Tanqueray 10", 7000, "", 0]]}, {"sub": "Vodkas", "items": [["Smirnoff bleu", 3000, "", 0], ["Absolut", 4000, "", 0], ["Stolichnaya", 4000, "", 0], ["Grey Goose", 5500, "", 0], ["Belvedere", 6000, "", 0], ["Ciroc", 6000, "", 0], ["Ciroc Green Apple", 6000, "", 0]]}, {"sub": "Rhums", "items": [["Captain Morgan", 3000, "", 0], ["Saint-James blanc", 3000, "", 0], ["Bacardi blanc", 3000, "", 0], ["Saint-James", 3500, "", 0], ["Havana Club", 3500, "", 0]]}]}, {"id": "liqueurs", "name": "Liqueurs & apéritifs", "note": "Prix du verre de 9 cl", "items": [["Get 27", 5000, "", 0], ["Get 31", 6000, "", 0], ["Aperol", 5000, "", 0], ["Malibu", 5000, "", 0], ["Campari", 5000, "", 0], ["Ricard", 4000, "", 0], ["Cointreau", 5000, "", 0], ["Grand Marnier", 6000, "", 0], ["Martini blanc", 4000, "", 0], ["Martini rouge", 4000, "", 0], ["Amarula", 5000, "", 0], ["Baileys", 5000, "", 0], ["Jägermeister", 5000, "", 0], ["Jack Daniel’s Fire", 6000, "", 0], ["Jack Daniel’s Honey", 6000, "", 0]]}]}};
+const $=s=>document.querySelector(s);
+const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ");
+const NEXT={carte:"bar",bar:"carte"}, SHORT={carte:"La carte",bar:"Bar"};
+let current=null,vegOnly=false,query="",spy=null;
+if(CONFIG.reviewUrl){["#reviewHome","#reviewFoot"].forEach(s=>{$(s).href=CONFIG.reviewUrl;$(s).classList.remove("hidden")})}
+document.querySelectorAll(".creditLink").forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
+function itemHTML(it){const[n,p,d,v]=it;return `<div class="item"><div class="txt"><div class="row"><span class="name">${n}${v?'<span class="leaf" title="Végétarien"></span>':""}</span>${d?`<div class="desc">${d}</div>`:""}<span class="price">${fmt(p)}<small> FCFA</small></span></div></div></div>`}
+function render(){
+  const data=MENU[current],q=norm(query.trim());
+  const match=it=>(!vegOnly||it[3])&&(!q||norm(it[0]).includes(q)||norm(it[2]).includes(q));
+  let html="",tabs="";
+  data.cats.forEach(cat=>{
+    let body="";
+    if(cat.groups)cat.groups.forEach(g=>{const its=g.items.filter(match);if(its.length)body+=(g.sub?`<h3 class="sub">${g.sub}</h3>`:"")+its.map(itemHTML).join("")});
+    else body=cat.items.filter(match).map(itemHTML).join("");
+    if(!body)return;
+    tabs+=`<button class="tab" data-target="${cat.id}">${cat.name}</button>`;
+    html+=`<section class="cat" id="cat-${cat.id}"><h2>${cat.name}</h2>${cat.note&&!q?`<p class="note">${cat.note}</p>`:""}${body}</section>`;
+  });
+  $("#content").innerHTML=html||'<p class="empty">Aucun résultat.</p>';
+  $("#tabs").innerHTML=tabs;$("#tabs").classList.toggle("hidden",!tabs);observe();
+}
+function observe(){
+  if(spy)spy.disconnect();
+  spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id.replace("cat-","");
+    document.querySelectorAll(".tab").forEach(c=>{const on=c.dataset.target===id;c.classList.toggle("active",on);
+      if(on){const b=$("#tabs");b.scrollTo({left:c.offsetLeft-b.clientWidth/2+c.clientWidth/2,behavior:"smooth"})}})}}),{rootMargin:"-130px 0px -70% 0px"});
+  document.querySelectorAll("section.cat").forEach(s=>spy.observe(s));
+}
+function open(key,push=true){
+  current=key;vegOnly=false;query="";$("#search").value="";$("#vegBtn").classList.remove("on");
+  $("#warn").classList.toggle("hidden",key!=="bar");
+  $("#menuTitle").textContent=MENU[key].title;$("#sw").textContent=SHORT[NEXT[key]];
+  $("#home").classList.add("hidden");$("#bg").classList.add("hidden");$("#menu").classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"instant"});render();
+  if(push)history.pushState({key},"","#"+key);
+}
+function home(push=true){
+  $("#menu").classList.add("hidden");$("#home").classList.remove("hidden");$("#bg").classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"instant"});if(push)history.pushState({},"",location.pathname);
+}
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>open(b.dataset.go)));
+$("#back").addEventListener("click",()=>home());
+$("#sw").addEventListener("click",()=>open(NEXT[current]));
+$("#search").addEventListener("input",e=>{query=e.target.value;render()});
+$("#vegBtn").addEventListener("click",e=>{vegOnly=!vegOnly;e.currentTarget.classList.toggle("on",vegOnly);render()});
+$("#tabs").addEventListener("click",e=>{const c=e.target.closest(".tab");if(!c)return;document.getElementById("cat-"+c.dataset.target).scrollIntoView({behavior:"smooth",block:"start"})});
+window.addEventListener("popstate",()=>{const h=location.hash.slice(1);if(MENU[h])open(h,false);else home(false)});
+if(MENU[location.hash.slice(1)])open(location.hash.slice(1),false);
+</script>
+</body>
+</html>
