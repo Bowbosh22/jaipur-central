@@ -57,7 +57,7 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 /* CARTE : bandeau étroit + 2 tuiles */
 .carte{display:grid;grid-template-columns:minmax(300px,34%) 1fr 1fr;border-top:1px solid rgba(226,189,122,.3);border-bottom:1px solid rgba(226,189,122,.3)}
 .carte .txt{padding:64px var(--pad) 64px var(--pad);display:flex;flex-direction:column;justify-content:center;background:#0f0a07}
-.carte .tile{position:relative;min-height:420px;display:flex;align-items:flex-end;background-size:cover;background-position:center;border-left:1px solid rgba(226,189,122,.3)}
+.carte .tile{position:relative;min-height:300px;display:flex;align-items:flex-end;background-size:cover;background-position:center;border-left:1px solid rgba(226,189,122,.3)}
 .carte .tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.9));transition:.3s}
 .carte .tile:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.95))}
 .carte .tile div{position:relative;padding:26px}
@@ -65,7 +65,7 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 .carte .tile span{font-size:.9rem;color:var(--soft)}
 
 /* CITATION bandeau plein écran */
-.band{position:relative;min-height:60vh;display:grid;place-items:center;text-align:center;padding:80px var(--pad);background:#000 url("interieur-jaipur-centrale-brazzaville.jpg") center/cover fixed}
+.band{position:relative;min-height:42vh;display:grid;place-items:center;text-align:center;padding:80px var(--pad);background:#000 url("interieur-jaipur-centrale-brazzaville.jpg") center/cover fixed}
 .band::after{content:"";position:absolute;inset:0;background:rgba(5,3,2,.72)}
 .band blockquote{position:relative;z-index:1;font-family:var(--serif);font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(1.6rem,5.4vw,4.4rem);line-height:1.2;color:#fff;max-width:1100px}
 .band blockquote em{font-style:normal;color:var(--gold)}
@@ -73,16 +73,16 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 /* CUISINE : mosaïque décalée */
 .cuisine{padding:96px var(--pad)}
 .cuisine .head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.mos{display:grid;grid-template-columns:5fr 3fr 4fr;gap:22px;margin-top:56px;align-items:start}
+.mos{display:grid;grid-template-columns:5fr 3fr 4fr;gap:22px;margin:56px auto 0;max-width:960px;align-items:start}
 .dish{position:relative;display:block;border:1px solid rgba(226,189,122,.35);overflow:hidden}
 .dish img{width:100%;object-fit:cover;transition:transform .6s}
 .dish:hover img{transform:scale(1.04)}
 .dish figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.9))}
 .dish b{display:block;font-family:var(--serif);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.9rem;color:var(--gold)}
 .dish span{font-size:.85rem;color:var(--soft)}
-.mos .d1 img{aspect-ratio:4/5}
-.mos .d2{margin-top:120px}.mos .d2 img{aspect-ratio:3/4}
-.mos .d3{margin-top:40px}.mos .d3 img{aspect-ratio:4/5}
+.mos .d1 img{aspect-ratio:1/1}
+.mos .d2{margin-top:90px}.mos .d2 img{aspect-ratio:3/4}
+.mos .d3{margin-top:30px}.mos .d3 img{aspect-ratio:4/5}
 
 /* AMBIANCE : largeurs variées */
 .zz{display:grid;align-items:center;border-top:1px solid rgba(226,189,122,.2)}
@@ -95,11 +95,11 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 .z1{grid-template-columns:minmax(260px,24%) 1fr;background:#0f0a07}
 .z1 .i{padding:56px 0 56px var(--pad)}.z1 img{aspect-ratio:4/5;border:1px solid rgba(226,189,122,.4)}
 /* 2 : texte étroit, grande image jusqu'au bord à droite */
-.z2{grid-template-columns:38% 1fr}
-.z2 img{height:100%;min-height:560px;aspect-ratio:auto}
+.z2{grid-template-columns:1fr minmax(320px,38%)}
+.z2 .i{padding:56px var(--pad) 56px 0}.z2 img{aspect-ratio:4/3;border:1px solid rgba(226,189,122,.4)}
 /* 3 : grande image au bord gauche, texte étroit */
-.z3{grid-template-columns:1fr 38%;background:#0f0a07}
-.z3 img{height:100%;min-height:560px}
+.z3{grid-template-columns:minmax(320px,38%) 1fr;background:#0f0a07}
+.z3 .i{padding:56px 0 56px var(--pad)}.z3 img{aspect-ratio:4/3;border:1px solid rgba(226,189,122,.4)}
 /* 4 : texte large, image étroite à droite */
 .z4{grid-template-columns:1fr minmax(260px,24%)}
 .z4 .i{padding:56px var(--pad) 56px 0}.z4 img{aspect-ratio:4/5;border:1px solid rgba(226,189,122,.4)}
@@ -115,9 +115,9 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 .hours div:last-child{border-bottom:0}.hours b{font-weight:400;color:var(--cream)}
 
 /* TROUVER : carte plein écran + carte flottante */
-.find{position:relative;border-top:1px solid rgba(226,189,122,.3)}
-.find iframe{display:block;width:100%;height:560px;border:0;filter:grayscale(.3) invert(.92) contrast(.9) hue-rotate(180deg)}
-.find .card{position:absolute;left:var(--pad);top:50%;transform:translateY(-50%);width:min(360px,calc(100% - 2*var(--pad)));background:rgba(10,7,5,.94);border:1px solid rgba(226,189,122,.5);padding:30px 28px}
+.find{display:grid;grid-template-columns:340px 1fr;gap:28px;max-width:1040px;margin:0 auto;padding:84px var(--pad);align-items:stretch}
+.find iframe{display:block;width:100%;height:100%;min-height:360px;border:1px solid rgba(226,189,122,.4);filter:grayscale(.3) invert(.92) contrast(.9) hue-rotate(180deg)}
+.find .card{order:-1;background:rgba(255,255,255,.02);border:1px solid rgba(226,189,122,.4);padding:30px 28px}
 .find .card h2{font-size:1.5rem;margin-bottom:18px}
 .find .card dt{font-family:var(--serif);letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;color:var(--gold);margin-top:14px}
 .find .card dd{color:var(--soft)}
@@ -131,7 +131,7 @@ footer a{color:#c9a46c}
 @media(max-width:900px){
  .carte{grid-template-columns:1fr 1fr}.carte .txt{grid-column:1/-1}.carte .tile{min-height:300px;border-top:1px solid rgba(226,189,122,.3)}.carte .tile:first-of-type{border-left:0}
  .mos{grid-template-columns:1fr 1fr}.mos .d1{grid-column:1/-1}.mos .d2{margin-top:0}.mos .d3{margin-top:60px}
- .z2,.z3{grid-template-columns:1fr}.z2 .t{order:-1}.z3 .t{order:2}.z2 img,.z3 img{min-height:0;aspect-ratio:4/3;height:auto}
+ .z2,.z3{grid-template-columns:1fr 1fr}.find{grid-template-columns:1fr}.find iframe{min-height:300px}
  .z1,.z4{grid-template-columns:1fr 1fr}
  .resa{grid-template-columns:1fr}
 }
@@ -142,7 +142,7 @@ footer a{color:#c9a46c}
  .mos{grid-template-columns:1fr}.mos .d3{margin-top:0}.mos .d2{margin-top:0}
  .z1,.z4{grid-template-columns:1fr}.z1 .i{padding:0}.z1 img,.z4 img{aspect-ratio:4/3}.z4 .i{padding:0;order:-1}.z4 .t{text-align:left}.z4 .t p{margin-left:0}
  .zz .t{padding:36px var(--pad)}
- .find iframe{height:340px}.find .card{position:relative;top:auto;left:auto;transform:none;width:auto;border-left:0;border-right:0}
+ .z2,.z3{grid-template-columns:1fr}.z2 .i{padding:0;order:-1}.z3 .i{padding:0}.z2 .t{order:0}.find{padding:48px var(--pad)}.find iframe{height:300px;min-height:0}
  .btn{flex:1 1 100%;text-align:center}
  body{padding-bottom:64px}
  .fab{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,7,5,.96);border-top:1px solid rgba(226,189,122,.5);padding-bottom:env(safe-area-inset-bottom)}
@@ -189,10 +189,10 @@ footer a{color:#c9a46c}
 </section>
 <section class="zz z2">
   <div class="t"><span class="num">02</span><p class="kicker">La salle</p><h3>Une verrière lumineuse</h3><p>Sous les arches de bois, la lumière du jour inonde la salle. Le soir, l’ambiance devient plus chaleureuse.</p></div>
-  <img src="salle-jaipur-centrale-brazzaville.jpg" alt="Salle sous verrière de Jaipur Centrale" loading="lazy">
+  <div class="i"><img src="salle-jaipur-centrale-brazzaville.jpg" alt="Salle sous verrière de Jaipur Centrale" loading="lazy"></div>
 </section>
 <section class="zz z3">
-  <img src="interieur-jaipur-centrale-brazzaville.jpg" alt="Tables et intérieur de Jaipur Centrale" loading="lazy">
+  <div class="i"><img src="interieur-jaipur-centrale-brazzaville.jpg" alt="Tables et intérieur de Jaipur Centrale" loading="lazy"></div>
   <div class="t"><span class="num">03</span><p class="kicker">À table</p><h3>Des tables pour chaque occasion</h3><p>Un repas entre amis, en famille ou entre collègues : installez-vous confortablement et profitez de la carte.</p></div>
 </section>
 <section class="zz z4">
