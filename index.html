@@ -144,12 +144,15 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 .faq details[open] summary{color:var(--gold)}
 .faq details[open] summary::after{content:"–"}
 .faq details p{padding:0 4px 22px;color:var(--soft);max-width:640px}
-.cross{padding:84px var(--pad);border-top:1px solid rgba(226,189,122,.2);background:#0f0a07}
-.crossin{max-width:900px;margin:0 auto;display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:48px;align-items:center}
-.xtxt h2{font-size:clamp(1.4rem,2.6vw,2.1rem);margin:10px 0 14px}
-.xtxt p:not(.kicker){color:var(--soft);max-width:420px}
+.cross{padding:0;border-top:1px solid rgba(226,189,122,.2);background:#0f0a07;overflow:hidden}
+.crossin{max-width:none;margin:0;display:grid;grid-template-columns:minmax(300px,42%) 1fr;gap:0;align-items:stretch}
+.xtxt{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px max(var(--pad),7vw) 80px clamp(36px,7vw,110px)}
+.xtxt::after{content:"JAIPUR";position:absolute;right:-1vw;bottom:-.18em;font-family:var(--serif);font-weight:500;font-size:clamp(5rem,17vw,15rem);line-height:1;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1px rgba(226,189,122,.16);pointer-events:none;white-space:nowrap}
+.xtxt>*{position:relative;z-index:1}
+.xtxt h2{font-size:clamp(1.5rem,3vw,2.6rem);margin:12px 0 18px;max-width:14em}
+.xtxt p:not(.kicker){color:var(--soft);max-width:400px}
 .xtxt .btn{margin-top:22px}
-.xcard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;aspect-ratio:1/1;padding:26px;background-size:cover;background-position:center;border:1px solid rgba(226,189,122,.55);overflow:hidden;transition:.3s}
+.xcard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;aspect-ratio:1/1;padding:26px;background-size:cover;background-position:center;border:0;overflow:hidden;transition:.3s}
 .xcard::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 20%,rgba(0,0,0,.88));transition:.3s}
 .xcard:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.92))}
 .xcard>*{position:relative}
@@ -164,7 +167,7 @@ footer a{color:#c9a46c}
 .fab{display:none}
 
 @media(max-width:900px){
- .crossin{grid-template-columns:1fr;gap:28px}.xcard{max-width:420px}
+ .crossin{grid-template-columns:1fr}.xcard{max-width:none}.xtxt{padding:44px var(--pad) 64px}
  .carte{grid-template-columns:1fr 1fr}.carte .txt{grid-column:1/-1}.carte .tile{min-height:300px;border-top:1px solid rgba(226,189,122,.3)}.carte .tile:first-of-type{border-left:0}
  .mos{grid-template-columns:1fr 1fr}.mos .d1{grid-column:1/-1}.mos .d2{margin-top:0}.mos .d3{margin-top:60px}
  .z2,.z3{grid-template-columns:1fr 1fr}.find{grid-template-columns:1fr}.find iframe{min-height:300px}
@@ -272,19 +275,6 @@ footer a{color:#c9a46c}
   </div>
 </section>
 
-<section class="find">
-  <iframe title="Carte Google Maps : Jaipur Centrale, Brazzaville" src="https://maps.google.com/maps?q=Jaipur%20Centrale%20Brazzaville&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <div class="card">
-    <h2>Nous <em>trouver</em></h2>
-    <dl>
-      <dt>Adresse</dt><dd>Rond-point City Center<br>Brazzaville, Congo</dd>
-      <dt>Téléphone</dt><dd><a href="tel:+242066951111">+242 06 695 11 11</a></dd>
-      <dt>Avis</dt><dd><a href="https://search.google.com/local/reviews?placeid=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Lire les avis Google</a></dd>
-    </dl>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jaipur%20Centrale%20Brazzaville&query_place_id=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Itinéraire</a>
-  </div>
-</section>
-
 <section class="cross">
   <div class="crossin">
     <a class="xcard" href="https://bowbosh22.github.io/jaipur-site/index.html" style="background-image:url('jaipur-restaurant-indien-brazzaville.jpg')" aria-label="Découvrir le restaurant Jaipur à Brazzaville">
@@ -300,6 +290,21 @@ footer a{color:#c9a46c}
     </div>
   </div>
 </section>
+
+<section class="find">
+  <iframe title="Carte Google Maps : Jaipur Centrale, Brazzaville" src="https://maps.google.com/maps?q=Jaipur%20Centrale%20Brazzaville&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <div class="card">
+    <h2>Nous <em>trouver</em></h2>
+    <dl>
+      <dt>Adresse</dt><dd>Rond-point City Center<br>Brazzaville, Congo</dd>
+      <dt>Téléphone</dt><dd><a href="tel:+242066951111">+242 06 695 11 11</a></dd>
+      <dt>Avis</dt><dd><a href="https://search.google.com/local/reviews?placeid=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Lire les avis Google</a></dd>
+    </dl>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jaipur%20Centrale%20Brazzaville&query_place_id=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Itinéraire</a>
+  </div>
+</section>
+
+
 
 <footer>
   <img src="logo-jaipur-centrale.png" alt="Logo Jaipur Centrale">
