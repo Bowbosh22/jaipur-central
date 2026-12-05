@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Restaurant","name":"Jaipur Centrale — Bar BBQ","url":"https://bowbosh22.github.io/jaipur-central/","image":"https://bowbosh22.github.io/jaipur-central/salle-jaipur-centrale-brazzaville.jpg","servesCuisine":["Grillades","Pizza","Snack"],"hasMenu":"https://bowbosh22.github.io/jaipur-central/menu.html","sameAs":["https://www.instagram.com/jaipurrestaurantcongo/","https://www.facebook.com/Jaipurrestaurantcongo"],"telephone":"+242066951111","address":{"@type":"PostalAddress","streetAddress":"Rond-point City Center","addressLocality":"Brazzaville","addressCountry":"CG"}}
+{"@context":"https://schema.org","@type":"Restaurant","name":"Jaipur Centrale — Bar BBQ","url":"https://bowbosh22.github.io/jaipur-central/","image":"https://bowbosh22.github.io/jaipur-central/salle-jaipur-centrale-brazzaville.jpg","servesCuisine":["Grillades","Pizza","Snack"],"hasMenu":"https://bowbosh22.github.io/jaipur-central/menu.html","sameAs":["https://www.instagram.com/jaipurrestaurantcongo/","https://www.facebook.com/Jaipurrestaurantcongo"],"telephone":"+242066951111","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"23:59"}],"address":{"@type":"PostalAddress","streetAddress":"Rond-point City Center","addressLocality":"Brazzaville","addressCountry":"CG"}}
 </script>
 <style>
 :root{--gold:#e2bd7a;--gold2:#b8935a;--cream:#ffefdc;--soft:#d6c6ad;--serif:'Cinzel','Times New Roman',serif;--sans:'Jost','Helvetica Neue',Arial,sans-serif;--pad:clamp(22px,5vw,80px)}
@@ -57,6 +57,11 @@ p.lead{color:var(--soft);max-width:460px;margin-top:18px}
 /* CARTE : bandeau étroit + 2 tuiles */
 .carte{display:grid;grid-template-columns:minmax(300px,34%) 1fr 1fr;border-top:1px solid rgba(226,189,122,.3);border-bottom:1px solid rgba(226,189,122,.3)}
 .carte .txt{padding:64px var(--pad) 64px var(--pad);display:flex;flex-direction:column;justify-content:center;background:#0f0a07}
+.qrbox{display:flex;align-items:center;gap:18px;margin-top:26px;padding:14px 18px 14px 14px;border:1px solid rgba(226,189,122,.4);max-width:380px;transition:.25s}
+.qrbox:hover{border-color:var(--gold);background:rgba(226,189,122,.05)}
+.qrbox img{width:104px;height:104px;background:#fff;padding:7px;flex:none;display:block}
+.qrbox b{display:block;font-family:var(--serif);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:var(--gold);margin-bottom:4px}
+.qrbox span{color:var(--soft);font-size:.9rem;line-height:1.45}
 .carte .tile{position:relative;min-height:300px;display:flex;align-items:flex-end;background-size:cover;background-position:center;border-left:1px solid rgba(226,189,122,.3)}
 .carte .tile::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.9));transition:.3s}
 .carte .tile:hover::before{background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.95))}
@@ -190,7 +195,7 @@ footer a{color:#c9a46c}
 }
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Où se trouve Jaipur Centrale ?", "acceptedAnswer": {"@type": "Answer", "text": "Jaipur Centrale est situé au Rond-point City Center, en plein centre de Brazzaville. Le bouton « Itinéraire » ouvre le trajet dans Google Maps."}}, {"@type": "Question", "name": "Que peut-on manger chez Jaipur Centrale ?", "acceptedAnswer": {"@type": "Answer", "text": "La carte propose des grillades au feu (poulet, bœuf, agneau, poisson, gambas), des pizzas, des sandwichs, du shawarma, des omelettes, des crêpes et des petits-déjeuners. Le menu complet avec les prix est en ligne."}}, {"@type": "Question", "name": "Y a-t-il un bar ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le bar propose des cocktails signature, des mocktails, des smoothies, des bières, des vins, des champagnes et des spiritueux. Les prix sont indiqués dans l’onglet « Bar & boissons » du menu."}}, {"@type": "Question", "name": "Comment réserver une table ?", "acceptedAnswer": {"@type": "Answer", "text": "Écrivez-nous sur WhatsApp ou appelez le +242 06 695 11 11. Nous répondons aussi aux demandes pour les anniversaires, les soirées, les repas d’équipe et la privatisation."}}, {"@type": "Question", "name": "Où voir le menu et les prix ?", "acceptedAnswer": {"@type": "Answer", "text": "Le menu est en ligne, avec tous les prix en FCFA. Il suffit de cliquer sur « Voir le menu » ou de scanner le QR code présent sur les tables."}}, {"@type": "Question", "name": "Quels sont les horaires d’ouverture ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour connaître les horaires du jour, appelez-nous au +242 06 695 11 11 ou consultez notre fiche Google."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Où se trouve Jaipur Centrale ?", "acceptedAnswer": {"@type": "Answer", "text": "Jaipur Centrale est situé au Rond-point City Center, en plein centre de Brazzaville. Le bouton « Itinéraire » ouvre le trajet dans Google Maps."}}, {"@type": "Question", "name": "Que peut-on manger chez Jaipur Centrale ?", "acceptedAnswer": {"@type": "Answer", "text": "La carte propose des grillades au feu (poulet, bœuf, agneau, poisson, gambas), des pizzas, des sandwichs, du shawarma, des omelettes, des crêpes et des petits-déjeuners. Le menu complet avec les prix est en ligne."}}, {"@type": "Question", "name": "Y a-t-il un bar ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le bar propose des cocktails signature, des mocktails, des smoothies, des bières, des vins, des champagnes et des spiritueux. Les prix sont indiqués dans l’onglet « Bar & boissons » du menu."}}, {"@type": "Question", "name": "Comment réserver une table ?", "acceptedAnswer": {"@type": "Answer", "text": "Écrivez-nous sur WhatsApp ou appelez le +242 06 695 11 11. Nous répondons aussi aux demandes pour les anniversaires, les soirées, les repas d’équipe et la privatisation."}}, {"@type": "Question", "name": "Où voir le menu et les prix ?", "acceptedAnswer": {"@type": "Answer", "text": "Le menu est en ligne, avec tous les prix en FCFA. Il suffit de cliquer sur « Voir le menu » ou de scanner le QR code présent sur les tables."}}, {"@type": "Question", "name": "Quels sont les horaires d’ouverture ?", "acceptedAnswer": {"@type": "Answer", "text": "Jaipur Centrale est ouvert de 9h à minuit, du lundi au samedi. Le restaurant est fermé le dimanche."}}]}
 </script>
 </head>
 <body>
@@ -209,6 +214,7 @@ footer a{color:#c9a46c}
     <p class="kicker">La carte</p>
     <h2>Du feu,<br>du <em>goût</em></h2>
     <p class="lead">Brochettes BBQ de poulet, bœuf, agneau et gambas, pizzas, shawarma, crêpes… et un bar complet.</p>
+    <a class="qrbox" href="menu.html" aria-label="Ouvrir le menu de Jaipur Centrale"><img src="qr-menu-jaipur-centrale.png" alt="QR code du menu de Jaipur Centrale" width="104" height="104"><span><b>Le menu sur votre téléphone</b>Scannez le QR code pour ouvrir la carte.</span></a>
   </div>
   <a class="tile" href="menu.html#carte" style="background-image:url('facade-jaipur-centrale-brazzaville.jpg')"><div><b>La carte</b><span>Grillades · Pizzas · Snacks</span></div></a>
   <a class="tile" href="menu.html#bar" style="background-image:url('cocktail-jaipur-centrale-brazzaville.jpg')"><div><b>Bar &amp; boissons</b><span>Cocktails · Vins · Spiritueux</span></div></a>
@@ -271,7 +277,7 @@ footer a{color:#c9a46c}
     <details><summary>Y a-t-il un bar ?</summary><p>Oui. Le bar propose des cocktails signature, des mocktails, des smoothies, des bières, des vins, des champagnes et des spiritueux. Les prix sont indiqués dans l’onglet « Bar & boissons » du menu.</p></details>
     <details><summary>Comment réserver une table ?</summary><p>Écrivez-nous sur WhatsApp ou appelez le +242 06 695 11 11. Nous répondons aussi aux demandes pour les anniversaires, les soirées, les repas d’équipe et la privatisation.</p></details>
     <details><summary>Où voir le menu et les prix ?</summary><p>Le menu est en ligne, avec tous les prix en FCFA. Il suffit de cliquer sur « Voir le menu » ou de scanner le QR code présent sur les tables.</p></details>
-    <details><summary>Quels sont les horaires d’ouverture ?</summary><p>Pour connaître les horaires du jour, appelez-nous au +242 06 695 11 11 ou consultez notre fiche Google.</p></details>
+    <details><summary>Quels sont les horaires d’ouverture ?</summary><p>Jaipur Centrale est ouvert de 9h à minuit, du lundi au samedi. Le restaurant est fermé le dimanche.</p></details>
   </div>
 </section>
 
@@ -315,7 +321,7 @@ footer a{color:#c9a46c}
 <nav class="fab" aria-label="Contact rapide"><a href="tel:+242066951111">Appeler</a><a class="wa" href="https://wa.me/242066951111?text=Bonjour%20Jaipur%20Centrale%2C%20je%20souhaite%20r%C3%A9server" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.google.com/maps/search/?api=1&query=Jaipur%20Centrale%20Brazzaville&query_place_id=ChIJe3uwZgAzahoRZr8sHpfgOxg" target="_blank" rel="noopener">Itinéraire</a></nav>
 <script>
 /* HORAIRES : remplir ci-dessous pour afficher le bloc, ex. ["Lundi – Vendredi","8h – 23h"] ; vide = masqué */
-const HORAIRES=[];
+const HORAIRES=[["Lundi – Samedi","9h – 00h"],["Dimanche","Fermé"]];
 if(HORAIRES.length){const h=document.getElementById("hours");h.innerHTML=HORAIRES.map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join("");h.classList.remove("hidden")}
 </script>
 </body>
