@@ -144,7 +144,14 @@ footer .addr{margin-top:0;margin-bottom:18px}
 .warn{color:#9d8a76;font-size:.74rem;margin:16px 0 0}
 footer .btn{max-width:320px;margin:0 auto 18px}
 </style>
-<style>.item{padding:13px 18px}.hero{height:190px}.logo{width:min(80%,340px)}</style>
+<style>.pdj{margin:0 auto 22px;width:min(88%,360px);padding:16px 18px;text-align:center;border:1px solid rgba(226,189,122,.6);background:rgba(10,7,5,.78);position:relative}
+.pdj::before,.pdj::after{content:"";position:absolute;width:16px;height:16px;border:1px solid #e2bd7a}
+.pdj::before{top:4px;left:4px;border-right:0;border-bottom:0}.pdj::after{bottom:4px;right:4px;border-left:0;border-top:0}
+.pdj-label{display:block;font-family:'Cinzel',serif;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem;color:#e2bd7a}
+.pdj-name{display:block;font-family:'Cinzel',serif;font-weight:500;letter-spacing:.07em;text-transform:uppercase;font-size:1.05rem;color:#fff;margin-top:7px}
+.pdj-desc{display:block;font-size:.84rem;color:#d6c6ad;margin-top:5px}
+.pdj-price{display:block;font-family:'Cinzel',serif;color:#e2bd7a;margin-top:7px;font-size:1rem}
+.item{padding:13px 18px}.hero{height:190px}.logo{width:min(80%,340px)}</style>
 </head>
 <body>
 <div id="bg"></div>
@@ -152,6 +159,7 @@ footer .btn{max-width:320px;margin:0 auto 18px}
   <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Menu de Jaipur Centrale à Brazzaville : grillades BBQ, pizzas, cocktails et boissons</h1>
   <img class="logo" src="logo-jaipur-centrale.png" alt="Logo Jaipur Centrale, Bar BBQ à Brazzaville">
   <p class="tag">Découvrez notre carte</p>
+  <div class="pdj hidden" id="pdj"><span class="pdj-label">Plat du jour</span><b class="pdj-name" id="pdjName"></b><span class="pdj-desc" id="pdjDesc"></span><span class="pdj-price" id="pdjPrice"></span></div>
   <div class="choices">
     <button class="btn" data-go="carte">La carte</button>
     <button class="btn" data-go="bar">Bar &amp; boissons</button>
@@ -255,8 +263,29 @@ function rowsToCats(rows){
   cats.forEach(c=>{if(c.groups.length){if(c.items.length)c.groups.unshift({sub:"",items:c.items});delete c.items}else delete c.groups});
   return cats;
 }
+
+/* ---- Plat du jour : une ligne « Plat du jour » dans l’onglet « La carte » du Google Sheet ---- */
+let PLAT_DU_JOUR={name:""};
+function parseDate(v){v=(v||"").trim();let m;
+  if((m=v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})$/)))return new Date(+(m[3].length===2?"20"+m[3]:m[3]),+m[2]-1,+m[1],23,59,59);
+  if((m=v.match(/^(\d{4})-(\d{2})-(\d{2})/)))return new Date(+m[1],+m[2]-1,+m[3],23,59,59);return null}
+function jourFromRows(rows){
+  const r=rows.find(r=>norm(r[0]||"").trim()==="plat du jour"&&(r[2]||"").trim()&&!isNo(r[6]));
+  if(!r)return{name:""};
+  const until=parseDate(r[8]);
+  if(until&&until<new Date())return{name:""};
+  return{name:r[2].trim(),desc:(r[3]||"").trim(),price:parseInt(String(r[4]||"").replace(/\D/g,""),10)||0};
+}
+function showPdj(){
+  const ok=PLAT_DU_JOUR&&PLAT_DU_JOUR.name;
+  $("#pdj").classList.toggle("hidden",!ok);
+  if(!ok)return;
+  $("#pdjName").textContent=PLAT_DU_JOUR.name;
+  $("#pdjDesc").textContent=PLAT_DU_JOUR.desc||"";
+  $("#pdjPrice").textContent=PLAT_DU_JOUR.price?PLAT_DU_JOUR.price.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ")+" FCFA":"";
+}
 const sheetURL=gid=>`https://docs.google.com/spreadsheets/d/e/${CONFIG.sheetId}/pub?gid=${gid}&single=true&output=csv`;
-function restoreCache(){["carte","bar"].forEach(k=>{try{const c=JSON.parse(localStorage.getItem("jc_"+k)||"null");if(c&&c.length)MENU[k].cats=c}catch(e){}})}
+function restoreCache(){try{const j=JSON.parse(localStorage.getItem("jc_jour")||"null");if(j)PLAT_DU_JOUR=j}catch(e){}["carte","bar"].forEach(k=>{try{const c=JSON.parse(localStorage.getItem("jc_"+k)||"null");if(c&&c.length)MENU[k].cats=c}catch(e){}})}
 async function loadSheet(){
   if(!CONFIG.sheetId)return;
   await Promise.all(["carte","bar"].map(async k=>{
@@ -266,13 +295,17 @@ async function loadSheet(){
       const res=await fetch(sheetURL(gid),{cache:"no-store",signal:ctl.signal});clearTimeout(to);
       if(!res.ok)throw new Error("http");
       const txt=await res.text();if(/^\s*<(!doctype|html)/i.test(txt))throw new Error("html");
-      const cats=rowsToCats(parseCSV(txt).slice(1));
+      const rows=parseCSV(txt).slice(1);
+      if(k==="carte"){PLAT_DU_JOUR=jourFromRows(rows);try{localStorage.setItem("jc_jour",JSON.stringify(PLAT_DU_JOUR))}catch(e){}}
+      const cats=rowsToCats(rows.filter(r=>norm(r[0]||"").trim()!=="plat du jour"));
       if(cats.length){MENU[k].cats=cats;try{localStorage.setItem("jc_"+k,JSON.stringify(cats))}catch(e){}}
     }catch(e){/* en cas de souci, la carte déjà affichée reste en place */}
   }));
+  showPdj();
   if(current)render();
 }
 if(CONFIG.sheetId)restoreCache();
+showPdj();
 if(MENU[location.hash.slice(1)])open(location.hash.slice(1),false);
 loadSheet();
 </script>
